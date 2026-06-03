@@ -85,6 +85,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Lovable App" },
+      { name: "twitter:description", content: "Lovable Generated Project" },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/9d687d46-13f8-46a9-b4f6-946c2690bd75/id-preview-a5d05280--fb6d3e8c-883c-444f-82a8-f0d24856aeb2.lovable.app-1780528292304.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/9d687d46-13f8-46a9-b4f6-946c2690bd75/id-preview-a5d05280--fb6d3e8c-883c-444f-82a8-f0d24856aeb2.lovable.app-1780528292304.png" },
     ],
     links: [
       {
