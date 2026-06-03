@@ -1,29 +1,68 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Navbar } from "@/components/portfolio/Navbar";
+import { Hero } from "@/components/portfolio/Hero";
+import { About } from "@/components/portfolio/About";
+import { ExperienceTimeline } from "@/components/portfolio/ExperienceTimeline";
+import { Projects } from "@/components/portfolio/ProjectCard";
+import { SkillsSection } from "@/components/portfolio/SkillsSection";
+import { Certifications } from "@/components/portfolio/Certifications";
+import { Contact } from "@/components/portfolio/Contact";
+import { Footer } from "@/components/portfolio/Footer";
+import { profile } from "@/data/profile";
+
+const title = "Juan Camilo Sarabino — Software Developer | Fullstack";
+const description =
+  "Portafolio profesional de Juan Camilo Sarabino Alegría: desarrollador fullstack en Java, Spring Boot, React, Angular y microservicios. Popayán, Colombia.";
+
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: profile.name,
+  jobTitle: "Software Developer / Fullstack Developer",
+  email: profile.emails[0],
+  url: profile.linkedin,
+  sameAs: [profile.github, profile.linkedin],
+  address: { "@type": "PostalAddress", addressLocality: "Popayán", addressCountry: "CO" },
+  knowsAbout: profile.heroTech,
+  alumniOf: { "@type": "CollegeOrUniversity", name: "Universidad del Cauca" },
+};
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Your App" },
-      { name: "description", content: "Replace this with a one-sentence description of your app." },
-      { property: "og:title", content: "Your App" },
-      { property: "og:description", content: "Replace this with a one-sentence description of your app." },
+      { title },
+      { name: "description", content: description },
+      { name: "author", content: profile.name },
+      { property: "og:title", content: title },
+      { property: "og:description", content: description },
+      { property: "og:type", content: "profile" },
+      { property: "og:url", content: "/" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: title },
+      { name: "twitter:description", content: description },
+    ],
+    links: [{ rel: "canonical", href: "/" }],
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify(personJsonLd) },
     ],
   }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="min-h-screen bg-background text-foreground">
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <ExperienceTimeline />
+        <Projects />
+        <SkillsSection />
+        <Certifications />
+        <Contact />
+      </main>
+      <Footer />
     </div>
   );
 }
