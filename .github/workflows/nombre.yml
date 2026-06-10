@@ -24,19 +24,35 @@ jobs:
       - name: Install dependencies
         run: |
           if [ -f package-lock.json ]; then
-            npm ci
+            npm ci --legacy-peer-deps
           else
-            npm install
+            npm install --legacy-peer-deps
           fi
 
       - name: Build portfolio
         run: npm run build
 
+      - name: Detect build output
+        run: |
+          echo "Checking build output..."
+          ls -la
+          find . -maxdepth 3 -type d | grep -E "dist|output|public|build|nitro" || true
+
       - name: Deploy to jsarabino.github.io
         run: |
           rm -rf deploy
           mkdir deploy
-          cp -r dist/* deploy/
+
+          if [ -d "dist" ]; then
+            echo "Using dist as build output"
+            cp -r dist/* deploy/
+          elif [ -d ".output/public" ]; then
+            echo "Using .output/public as build output"
+            cp -r .output/public/* deploy/
+          else
+            echo "No compatible static build output found"
+            exit 1
+          fi
 
           cd deploy
           touch .nojekyll
