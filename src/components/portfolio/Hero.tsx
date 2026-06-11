@@ -1,9 +1,19 @@
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { Card, CardContent } from "@/components/ui/card";
 import { profile } from "@/data/profile";
-import { Download, Github, Linkedin, Mail, MapPin, ArrowRight } from "lucide-react";
+import { Download, Github, Linkedin, Mail, MapPin, ArrowRight, Briefcase, Target, Sparkles, CheckCircle2 } from "lucide-react";
 
 export function Hero() {
+  const q = profile.quickProfile;
+  const rows = [
+    { icon: Briefcase, label: "Busco", value: q.looking },
+    { icon: Sparkles, label: "Fortalezas", value: q.strengths },
+    { icon: Target, label: "Mejor evidencia", value: q.evidence },
+    { icon: MapPin, label: "Ubicación", value: q.location },
+    { icon: CheckCircle2, label: "Disponibilidad", value: q.availability },
+  ];
+
   return (
     <section id="inicio" className="relative overflow-hidden">
       <div className="absolute inset-0 -z-10 bg-hero-gradient opacity-[0.04] dark:opacity-100" />
@@ -33,25 +43,19 @@ export function Hero() {
 
           <div className="mt-6 flex flex-wrap gap-2">
             {profile.heroTech.map((t) => (
-              <Badge key={t} variant="secondary" className="rounded-md font-medium">
-                {t}
-              </Badge>
+              <Badge key={t} variant="secondary" className="rounded-md font-medium">{t}</Badge>
             ))}
           </div>
 
           <div className="mt-8 flex flex-wrap gap-3">
             <Button asChild size="lg">
-              <a href="#proyectos">
-                Ver proyectos <ArrowRight className="size-4" />
-              </a>
+              <a href="#proyectos">Ver proyectos <ArrowRight className="size-4" /></a>
             </Button>
             <Button asChild size="lg" variant="outline">
               <a href="#contacto">Contactarme</a>
             </Button>
             <Button asChild size="lg" variant="ghost">
-              <a href={profile.cv} download>
-                <Download className="size-4" /> Descargar CV
-              </a>
+              <a href={profile.cv} download><Download className="size-4" /> Descargar CV</a>
             </Button>
           </div>
 
@@ -69,26 +73,30 @@ export function Hero() {
         </div>
 
         <div className="relative animate-fade-up lg:justify-self-end" style={{ animationDelay: "0.15s" }}>
-          <div className="relative rounded-2xl border border-border bg-card p-6 shadow-card">
+          <Card className="relative w-full border-border shadow-card lg:w-[420px]">
             <div className="absolute -inset-1 -z-10 rounded-2xl bg-accent-gradient opacity-20 blur-xl" />
-            <div className="flex items-center gap-2 border-b border-border pb-3 text-xs text-muted-foreground">
-              <span className="size-2.5 rounded-full bg-destructive/70" />
-              <span className="size-2.5 rounded-full bg-accent/60" />
-              <span className="size-2.5 rounded-full bg-primary/60" />
-              <span className="ml-2 font-mono">~/juan.profile.ts</span>
-            </div>
-            <pre className="mt-3 overflow-x-auto font-mono text-[13px] leading-relaxed text-foreground/90">
-{`const dev = {
-  name: "Juan Camilo Sarabino",
-  role: "Fullstack Developer",
-  stack: ["Java", "Spring Boot",
-          "React", "Angular",
-          "Docker", "PostgreSQL"],
-  focus: "Microservicios + DDD",
-  open_to_work: true,
-};`}
-            </pre>
-          </div>
+            <CardContent className="p-6">
+              <div className="mb-4 flex items-center justify-between">
+                <p className="font-mono text-xs font-semibold uppercase tracking-widest text-accent">
+                  Perfil rápido
+                </p>
+                <Badge variant="outline" className="rounded-md text-xs">Para reclutadores</Badge>
+              </div>
+              <ul className="space-y-3">
+                {rows.map(({ icon: Icon, label, value }) => (
+                  <li key={label} className="flex gap-3">
+                    <span className="mt-0.5 rounded-md bg-accent/15 p-1.5 text-accent">
+                      <Icon className="size-3.5" />
+                    </span>
+                    <div className="min-w-0">
+                      <p className="text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">{label}</p>
+                      <p className="text-sm font-medium leading-snug">{value}</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </CardContent>
+          </Card>
         </div>
       </div>
     </section>
