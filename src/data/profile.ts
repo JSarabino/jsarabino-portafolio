@@ -16,13 +16,13 @@ export const profile = {
     strengths: "Java + Spring Boot, React/Angular, APIs REST, Docker, arquitectura limpia",
     evidence: "AgroMercado y Sistema de Autoevaluación Docente",
     location: "Popayán, Colombia",
-    availability: "Abierto a nuevas oportunidades",
+    availability: "Abierto a nuevas oportunidades — modalidad remota",
   },
   experience: [
     {
       role: "Desarrollador Fullstack — AgroMercado",
       org: "Universidad del Cauca",
-      date: "Julio 2025 — Presente",
+      date: "Julio 2025 — Diciembre 2025",
       description:
         "Desarrollo de plataforma fullstack basada en microservicios para conectar productores locales con compradores urbanos en Popayán.",
       points: [
@@ -50,7 +50,7 @@ export const profile = {
     {
       name: "AgroMercado",
       role: "Desarrollador Fullstack",
-      status: "En desarrollo",
+      status: "Funcional / académico",
       problem:
         "Conectar productores locales con compradores urbanos de Popayán mediante una plataforma web escalable.",
       contribution:
@@ -90,17 +90,7 @@ export const profile = {
         "Outbox", "Diagramas C4", "Metodologías ágiles", "Pruebas unitarias",
       ],
       Herramientas: ["Git", "GitHub", "Docker", "Postman", "Figma", "Jira"],
-    },
-    "Conocimiento complementario": {
       General: ["Bootstrap", "RabbitMQ", "SSR / SEO básico", "Documentación técnica"],
-    },
-    "Actualmente aprendiendo": {
-      General: [
-        "Oracle Cloud Infrastructure",
-        "Inteligencia de Datos y RAG Avanzado",
-        "Ingeniería de Agentes y Automatización con IA",
-        "Desarrollo y Orquestación con IA Generativa",
-      ],
     },
   },
   workStyle: [

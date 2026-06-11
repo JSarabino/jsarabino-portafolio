@@ -2,13 +2,13 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { profile } from "@/data/profile";
-import { Download, Github, Linkedin, Mail, MapPin, ArrowRight, Briefcase, Target, Sparkles, CheckCircle2 } from "lucide-react";
+import { Download, Github, Linkedin, Mail, MapPin, ArrowRight, Briefcase, Target, Code2, CheckCircle2 } from "lucide-react";
 
 export function Hero() {
   const q = profile.quickProfile;
   const rows = [
     { icon: Briefcase, label: "Busco", value: q.looking },
-    { icon: Sparkles, label: "Fortalezas", value: q.strengths },
+    { icon: Code2, label: "Fortalezas", value: q.strengths },
     { icon: Target, label: "Mejor evidencia", value: q.evidence },
     { icon: MapPin, label: "Ubicación", value: q.location },
     { icon: CheckCircle2, label: "Disponibilidad", value: q.availability },
@@ -26,7 +26,7 @@ export function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75"></span>
               <span className="relative inline-flex size-2 rounded-full bg-accent"></span>
             </span>
-            Disponible para nuevas oportunidades
+            Abierto a nuevas oportunidades · Remoto
           </div>
 
           <h1 className="font-display text-4xl font-bold leading-[1.05] tracking-tight md:text-6xl">
