@@ -1,7 +1,7 @@
 import { profile } from "@/data/profile";
 import { SectionHeader } from "./About";
 import { Button } from "@/components/ui/button";
-import { Github, Linkedin, Mail, MapPin, ExternalLink } from "lucide-react";
+import { Github, Linkedin, Mail, MapPin } from "lucide-react";
 
 export function Contact() {
   return (
@@ -10,16 +10,14 @@ export function Contact() {
         <SectionHeader
           eyebrow="Contacto"
           title="¿Hablamos sobre una oportunidad?"
-          description="Estoy abierto a oportunidades como desarrollador fullstack, backend o frontend, especialmente en equipos donde pueda aportar en desarrollo web, APIs REST, arquitectura limpia y soluciones escalables."
+          description="Busco oportunidades como desarrollador backend junior en equipos que trabajen con Java, Python o integración de servicios de IA."
         />
 
         <div className="mt-10 grid gap-3 sm:grid-cols-2">
-          <ContactItem icon={<Mail className="size-4" />} label="Email principal" value={profile.emails[0]} href={`mailto:${profile.emails[0]}`} />
-          <ContactItem icon={<Mail className="size-4" />} label="Email alternativo" value={profile.emails[1]} href={`mailto:${profile.emails[1]}`} />
+          <ContactItem icon={<Mail className="size-4" />} label="Correo personal" value={profile.emails[0]} href={`mailto:${profile.emails[0]}`} />
+          <ContactItem icon={<Mail className="size-4" />} label="Correo universitario" value={profile.emails[1]} href={`mailto:${profile.emails[1]}`} />
           <ContactItem icon={<Github className="size-4" />} label="GitHub" value="github.com/JSarabino" href={profile.github} />
           <ContactItem icon={<Linkedin className="size-4" />} label="LinkedIn" value="linkedin.com/in/jsarabino" href={profile.linkedin} />
-          <ContactItem icon={<ExternalLink className="size-4" />} label="Repositorio del portafolio" value="github.com/JSarabino/jsarabino-portafolio" href={profile.githubPortfolio} />
-          <ContactItem icon={<ExternalLink className="size-4" />} label="Sitio desplegado" value="jsarabino-portafolio.vercel.app" href={profile.deployedSite} />
           <ContactItem icon={<MapPin className="size-4" />} label="Ubicación" value={profile.location} />
         </div>
 

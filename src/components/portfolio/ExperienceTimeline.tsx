@@ -7,7 +7,7 @@ export function ExperienceTimeline() {
   return (
     <section id="experiencia" className="bg-secondary/30 py-20 md:py-24">
       <div className="mx-auto max-w-6xl px-4">
-        <SectionHeader eyebrow="Experiencia" title="Trayectoria profesional" />
+        <SectionHeader eyebrow="Experiencia" title="Simulación laboral y proyectos académicos" />
 
         <ol className="relative mt-12 space-y-10 border-l-2 border-border pl-6 md:pl-10">
           {profile.experience.map((exp) => (
@@ -41,7 +41,7 @@ export function ExperienceTimeline() {
                     rel="noreferrer"
                     className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:underline"
                   >
-                    Ver repositorio <ExternalLink className="size-3.5" />
+                    Ver en GitHub <ExternalLink className="size-3.5" />
                   </a>
                 )}
               </article>

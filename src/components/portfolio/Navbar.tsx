@@ -6,9 +6,9 @@ import { useTheme } from "@/hooks/use-theme";
 
 const links = [
   { href: "#inicio", label: "Inicio" },
+  { href: "#proyectos", label: "Proyectos" },
   { href: "#sobre-mi", label: "Sobre mí" },
   { href: "#experiencia", label: "Experiencia" },
-  { href: "#proyectos", label: "Proyectos" },
   { href: "#habilidades", label: "Habilidades" },
   { href: "#certificaciones", label: "Certificaciones" },
   { href: "#contacto", label: "Contacto" },

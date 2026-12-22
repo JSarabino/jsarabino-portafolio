@@ -11,21 +11,20 @@ import { Contact } from "@/components/portfolio/Contact";
 import { Footer } from "@/components/portfolio/Footer";
 import { profile } from "@/data/profile";
 
-const title = "Juan Camilo Sarabino Alegría | Fullstack Developer";
-const description =
-  "Portafolio profesional de Juan Camilo Sarabino Alegría, desarrollador fullstack con experiencia en Java, Spring Boot, React, Angular, Docker, microservicios, APIs REST y arquitectura limpia.";
+const title = `${profile.name} | ${profile.title}`;
+const description = profile.summary;
 
 const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: profile.name,
-  jobTitle: "Software Developer / Fullstack Developer",
+  jobTitle: profile.title,
   email: profile.emails[0],
   url: profile.deployedSite,
-  sameAs: [profile.github, profile.linkedin, profile.githubPortfolio],
+  sameAs: [profile.github, profile.linkedin],
   address: { "@type": "PostalAddress", addressLocality: "Popayán", addressCountry: "CO" },
   knowsAbout: profile.heroTech,
-  alumniOf: { "@type": "CollegeOrUniversity", name: "Universidad del Cauca" },
+  affiliation: { "@type": "CollegeOrUniversity", name: "Universidad del Cauca" },
 };
 
 export const Route = createFileRoute("/")({
@@ -55,9 +54,9 @@ function Index() {
       <Navbar />
       <main>
         <Hero />
+        <Projects />
         <About />
         <ExperienceTimeline />
-        <Projects />
         <SkillsSection />
         <Learning />
         <Certifications />
