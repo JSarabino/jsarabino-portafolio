@@ -5,19 +5,19 @@ import { Workflow } from "lucide-react";
 export function About() {
   return (
     <section id="sobre-mi" className="mx-auto max-w-6xl px-4 py-20 md:py-24">
-      <SectionHeader eyebrow="Sobre mí" title="Desarrollador fullstack con foco en software mantenible" />
+      <SectionHeader eyebrow="Sobre mí" title="Cómo diseño un servicio" />
 
       <div className="mt-10 grid gap-8 lg:grid-cols-[1.4fr_1fr]">
         <div className="space-y-4 text-base leading-relaxed text-muted-foreground md:text-lg">
           <p>
             Soy <strong className="text-foreground">tesista de Ingeniería de Sistemas</strong> en la Universidad del Cauca.
-            Me enfoco en construir aplicaciones web fullstack mantenibles.
+            Me interesa decidir qué datos le pertenecen a cada servicio y cómo compartirlos sin acoplar todo el sistema.
           </p>
           <p>
-            Me interesa especialmente el <strong className="text-foreground">backend, la arquitectura limpia, los microservicios</strong> y el desarrollo frontend funcional.
+            Por ejemplo, cuando un agente revisa contenido educativo, la API debe saber qué versión evaluó, qué ocurrió si falló y desde dónde puede retomar el proceso.
           </p>
           <p>
-            Busco crecer como desarrollador junior/fullstack en equipos donde pueda aportar, aprender y documentar bien.
+            También he trabajado con React y Angular. Esa experiencia me ayuda a diseñar respuestas de API que el frontend pueda usar directamente.
           </p>
         </div>
 

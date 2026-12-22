@@ -9,7 +9,7 @@ export function Hero() {
   const rows = [
     { icon: Briefcase, label: "Busco", value: q.looking },
     { icon: Code2, label: "Fortalezas", value: q.strengths },
-    { icon: Target, label: "Mejor evidencia", value: q.evidence },
+    { icon: Target, label: "Proyectos", value: q.evidence },
     { icon: MapPin, label: "Ubicación", value: q.location },
     { icon: CheckCircle2, label: "Disponibilidad", value: q.availability },
   ];

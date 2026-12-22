@@ -1,34 +1,43 @@
+import { projects } from "./projects";
+
 export const profile = {
   name: "Juan Camilo Sarabino Alegría",
-  title: "Software Developer | Fullstack Developer",
+  title: "Desarrollador backend · Java y Python",
   location: "Popayán, Colombia",
   summary:
-    "Tesista de Ingeniería de Sistemas enfocado en construir aplicaciones web fullstack mantenibles, con énfasis en backend, arquitectura limpia y microservicios.",
-  emails: ["jsarabino@unicauca.edu.co", "juank3039@gmail.com"],
+    "Diseño APIs y microservicios para conectar sistemas. Trabajo con eventos para sincronizar datos y con IA para consultar documentos y adaptar material educativo.",
+  emails: ["jsarabino.dev@gmail.com", "jsarabino@unicauca.edu.co"],
   github: "https://github.com/JSarabino",
-  githubPortfolio: "https://github.com/JSarabino/jsarabino-portafolio",
   deployedSite: "https://jsarabino-portafolio.vercel.app/",
   linkedin: "https://www.linkedin.com/in/jsarabino",
   cv: "/CV_Juan_Camilo_Sarabino_Alegria.pdf",
-  heroTech: ["Java", "Spring Boot", "React", "Angular", "Docker", "PostgreSQL"],
+  heroTech: ["Java", "Spring Boot", "Python", "FastAPI", "RabbitMQ", "RAG"],
   quickProfile: {
-    looking: "Junior Fullstack / Backend / Frontend Developer",
-    strengths: "Java + Spring Boot, React/Angular, APIs REST, Docker, arquitectura limpia",
-    evidence: "AgroMercado y Sistema de Autoevaluación Docente",
+    looking: "Desarrollador backend junior",
+    strengths: "Modelado de dominio, APIs REST y orquestación de servicios",
+    evidence: projects.map(({ name }) => name).join(" · "),
     location: "Popayán, Colombia",
-    availability: "Abierto a nuevas oportunidades — modalidad remota",
+    availability: "Abierto a oportunidades remotas",
   },
   experience: [
     {
-      role: "Desarrollador Fullstack — AgroMercado",
+      role: "Desarrollador backend — NuevaMente",
+      org: "Oracle Next Education · Alura · No Country",
+      date: "2026",
+      description: "Simulación laboral en un equipo multidisciplinario durante la hackatón ONE.",
+      points: [
+        "Acordé contratos HTTP con los equipos de Agentes y Data/IA para integrar sus servicios.",
+        "Expuse el contenido y las evaluaciones del último ciclo al frontend y añadí pruebas de integración para recuperar revisiones interrumpidas.",
+      ],
+      repo: "https://github.com/No-Country-simulation/G10-LATAM-EQUIPO-7-NUEVAMENTE/pull/106",
+    },
+    {
+      role: "Desarrollador fullstack — AgroMercado",
       org: "Universidad del Cauca",
       date: "Julio 2025 — Diciembre 2025",
-      description:
-        "Desarrollo de plataforma fullstack basada en microservicios para conectar productores locales con compradores urbanos en Popayán.",
+      description: "Proyecto académico de comercialización agrícola en Popayán.",
       points: [
-        "Diseño del microservicio Accounts aplicando DDD, CQRS, Outbox y comunicación asíncrona con RabbitMQ.",
-        "Implementación con Spring Boot, React, Docker, PostgreSQL, MongoDB y JWT.",
-        "Modelado de dominio, diagramas C4 y documentación técnica con stakeholders.",
+        "Documenté los límites entre servicios con diagramas C4 y preparé el entorno de ejecución con Docker.",
       ],
       repo: "https://github.com/JSarabino/AgroMercado",
     },
@@ -46,58 +55,20 @@ export const profile = {
       repo: "https://github.com/JSarabino/Sistema-autoevaluacion-docente",
     },
   ],
-  projects: [
-    {
-      name: "AgroMercado",
-      role: "Desarrollador Fullstack",
-      status: "Funcional / académico",
-      problem:
-        "Conectar productores locales con compradores urbanos de Popayán mediante una plataforma web escalable.",
-      contribution:
-        "Diseño y desarrollo fullstack, con énfasis en el microservicio Accounts, autenticación, modelado de dominio y documentación técnica.",
-      challenge:
-        "Separar responsabilidades del dominio, manejar comunicación asíncrona y usar persistencia adecuada para comandos y consultas.",
-      solution:
-        "Spring Boot + React desplegados con Docker, aplicando DDD, CQRS, Outbox, RabbitMQ, PostgreSQL, MongoDB, JWT, arquitectura hexagonal y diagramas C4.",
-      tags: ["Spring Boot", "React", "Docker", "PostgreSQL", "MongoDB", "RabbitMQ", "DDD", "CQRS", "JWT"],
-      evidence: "Repositorio público, documentación técnica y diagramas C4.",
-      repo: "https://github.com/JSarabino/AgroMercado",
-    },
-    {
-      name: "Sistema Autoevaluación Docente",
-      role: "Desarrollador Fullstack",
-      status: "Funcional / académico",
-      problem:
-        "Gestionar el proceso de autoevaluación docente del programa de Ingeniería de Sistemas de la Universidad del Cauca.",
-      contribution:
-        "Desarrollo frontend y backend, autenticación, consumo de APIs REST, pruebas y documentación.",
-      challenge:
-        "Organizar una aplicación fullstack con frontend Angular y backend Express/TypeScript manteniendo separación por capas.",
-      solution:
-        "Angular 17 + Angular Material en frontend; Node.js, Express, TypeScript, Sequelize, MySQL y JWT en backend, con pruebas en Karma y Jasmine.",
-      tags: ["Angular 17", "Node.js", "Express", "TypeScript", "Sequelize", "MySQL", "JWT"],
-      evidence: "Repositorio público y documentación técnica.",
-      repo: "https://github.com/JSarabino/Sistema-autoevaluacion-docente",
-    },
-  ],
   skillGroups: {
     "Uso en proyectos principales": {
-      Backend: ["Java", "Spring Boot", "Spring Data JPA", "Node.js", "Express.js", "TypeScript", "APIs REST", "JWT"],
-      Frontend: ["React", "Angular", "TypeScript", "HTML", "CSS", "TailwindCSS", "Angular Material"],
-      "Bases de datos": ["PostgreSQL", "MySQL", "MongoDB", "Sequelize ORM"],
-      "Arquitectura y prácticas": [
-        "Microservicios", "Arquitectura Hexagonal", "DDD", "CQRS",
-        "Outbox", "Diagramas C4", "Metodologías ágiles", "Pruebas unitarias",
-      ],
-      Herramientas: ["Git", "GitHub", "Docker", "Postman", "Figma", "Jira"],
-      General: ["Bootstrap", "RabbitMQ", "SSR / SEO básico", "Documentación técnica"],
+      Backend: ["Java", "Spring Boot", "Python", "FastAPI", "APIs REST", "JWT"],
+      "Arquitectura y prácticas": ["Microservicios", "DDD", "CQRS", "Outbox", "RabbitMQ", "C4"],
+      "IA aplicada": ["RAG", "LangChain", "Gemini", "FAISS", "Verificación de citas"],
+      "Bases de datos": ["PostgreSQL", "MongoDB", "SQLite"],
+      Herramientas: ["Git", "Docker", "OCI Object Storage", "Pytest", "Postman"],
+      Frontend: ["React", "Angular", "TypeScript", "Tailwind CSS"],
     },
   },
   workStyle: [
-    "Trabajo colaborativo con stakeholders.",
-    "Comunicación clara de avances y decisiones técnicas.",
-    "Documentación técnica para facilitar mantenimiento.",
-    "Adaptabilidad para trabajar en frontend, backend y arquitectura.",
+    "Acuerdo con el equipo qué recibe y devuelve cada API.",
+    "Documento las decisiones de arquitectura con diagramas y ejemplos.",
+    "Pruebo qué ocurre si un servicio falla o una revisión se interrumpe.",
   ],
   learning: [
     "Oracle Next Education — ONE AI FOR TECH",

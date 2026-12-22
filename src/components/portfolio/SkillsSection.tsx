@@ -10,7 +10,7 @@ const icons: Record<string, React.ComponentType<{ className?: string }>> = {
   "Bases de datos": Database,
   Herramientas: Wrench,
   "Arquitectura y prácticas": Layers,
-  General: Boxes,
+  "IA aplicada": Boxes,
 };
 
 export function SkillsSection() {
@@ -20,8 +20,7 @@ export function SkillsSection() {
       <div className="mx-auto max-w-6xl px-4">
         <SectionHeader
           eyebrow="Habilidades"
-          title="Stack agrupado por evidencia"
-          description="Tecnologías usadas en proyectos reales y conocimientos complementarios aplicados en su desarrollo."
+          title="Tecnologías y prácticas"
         />
 
         <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
