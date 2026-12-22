@@ -1,23 +1,22 @@
 export const profile = {
   name: "Juan Camilo Sarabino Alegría",
   title: "Software Developer | Fullstack Developer",
+  heroTitle: "Software Developer | Backend & Applied AI",
   location: "Popayán, Colombia",
   summary:
-    "Tesista de Ingeniería de Sistemas enfocado en construir aplicaciones web fullstack mantenibles, con énfasis en backend, arquitectura limpia y microservicios.",
-  emails: ["jsarabino@unicauca.edu.co", "juank3039@gmail.com"],
+    "Tesista de Ingeniería de Sistemas en la Universidad del Cauca, enfocado en el desarrollo backend, la arquitectura de software y la integración de inteligencia artificial para resolver problemas reales.",
+  emails: ["jsarabino.dev@gmail.com", "jsarabino@unicauca.edu.co"],
   github: "https://github.com/JSarabino",
   githubPortfolio: "https://github.com/JSarabino/jsarabino-portafolio",
   deployedSite: "https://jsarabino-portafolio.vercel.app/",
   linkedin: "https://www.linkedin.com/in/jsarabino",
   cv: "/CV_Juan_Camilo_Sarabino_Alegria.pdf",
-  heroTech: ["Java", "Spring Boot", "React", "Angular", "Docker", "PostgreSQL"],
-  quickProfile: {
-    looking: "Junior Fullstack / Backend / Frontend Developer",
-    strengths: "Java + Spring Boot, React/Angular, APIs REST, Docker, arquitectura limpia",
-    evidence: "AgroMercado y Sistema de Autoevaluación Docente",
-    location: "Popayán, Colombia",
-    availability: "Abierto a nuevas oportunidades — modalidad remota",
-  },
+  heroTech: ["Java", "Spring Boot", "Python", "FastAPI", "Docker", "RAG"],
+  specializations: [
+    { title: "Desarrollo backend", description: "APIs REST, Java y Python." },
+    { title: "Arquitectura de software", description: "Microservicios, DDD, comunicación asíncrona y sistemas distribuidos." },
+    { title: "Inteligencia artificial aplicada", description: "RAG, agentes inteligentes y orquestación de procesos." },
+  ],
   experience: [
     {
       role: "Desarrollador Fullstack — AgroMercado",
