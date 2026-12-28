@@ -1,21 +1,26 @@
 export const profile = {
   name: "Juan Camilo Sarabino Alegría",
-  title: "Software Developer | Fullstack Developer",
-  heroTitle: "Software Developer | Backend & Applied AI",
+  title: "Software Developer",
+  photo: null as { url: string; alt: string } | null,
   location: "Popayán, Colombia",
   summary:
-    "Tesista de Ingeniería de Sistemas en la Universidad del Cauca, enfocado en el desarrollo backend, la arquitectura de software y la integración de inteligencia artificial para resolver problemas reales.",
+    "Diseño y desarrollo soluciones de software con énfasis en backend, arquitectura de software e inteligencia artificial aplicada. Mi experiencia en proyectos integra microservicios, comunicación asíncrona, orquestación de servicios y sistemas basados en RAG y agentes inteligentes para resolver problemas reales.",
   emails: ["jsarabino.dev@gmail.com", "jsarabino@unicauca.edu.co"],
   github: "https://github.com/JSarabino",
   githubPortfolio: "https://github.com/JSarabino/jsarabino-portafolio",
   deployedSite: "https://jsarabino-portafolio.vercel.app/",
   linkedin: "https://www.linkedin.com/in/jsarabino",
   cv: "/CV_Juan_Camilo_Sarabino_Alegria.pdf",
-  heroTech: ["Java", "Spring Boot", "Python", "FastAPI", "Docker", "RAG"],
-  specializations: [
-    { title: "Desarrollo backend", description: "APIs REST, Java y Python." },
-    { title: "Arquitectura de software", description: "Microservicios, DDD, comunicación asíncrona y sistemas distribuidos." },
-    { title: "Inteligencia artificial aplicada", description: "RAG, agentes inteligentes y orquestación de procesos." },
+  heroTech: ["Java", "Spring Boot", "Python", "FastAPI", "RabbitMQ", "Docker", "LangChain"],
+  availability: {
+    label: "Abierto a oportunidades laborales",
+    modes: "Remoto y presencial",
+    onsiteCities: "Popayán, Cali y Bogotá",
+  },
+  featuredProjects: [
+    { name: "AgroMercado", focus: "Arquitectura y microservicios", repo: "https://github.com/JSarabino/AgroMercado" },
+    { name: "BimBam Buy", focus: "Inteligencia artificial aplicada", repo: "https://github.com/JSarabino/bimbam-buy-ai-agent" },
+    { name: "NuevaMente", focus: "Backend y orquestación", repo: "https://github.com/No-Country-simulation/G10-LATAM-EQUIPO-7-NUEVAMENTE" },
   ],
   experience: [
     {

@@ -10,6 +10,8 @@ import {
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
+import { profile } from "@/data/profile";
+
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
@@ -78,18 +80,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: `${profile.name} | ${profile.title}` },
+      { name: "description", content: profile.summary },
+      { name: "author", content: profile.name },
+      { property: "og:title", content: `${profile.name} | ${profile.title}` },
+      { property: "og:description", content: profile.summary },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
-      { name: "twitter:title", content: "Lovable App" },
-      { name: "twitter:description", content: "Lovable Generated Project" },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/9d687d46-13f8-46a9-b4f6-946c2690bd75/id-preview-a5d05280--fb6d3e8c-883c-444f-82a8-f0d24856aeb2.lovable.app-1780528292304.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/9d687d46-13f8-46a9-b4f6-946c2690bd75/id-preview-a5d05280--fb6d3e8c-883c-444f-82a8-f0d24856aeb2.lovable.app-1780528292304.png" },
+      { name: "twitter:title", content: `${profile.name} | ${profile.title}` },
+      { name: "twitter:description", content: profile.summary },
     ],
     links: [
       {
@@ -106,7 +105,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="es">
       <head>
         <HeadContent />
       </head>

@@ -13,7 +13,7 @@ export function Contact() {
           description="Estoy abierto a oportunidades como desarrollador fullstack, backend o frontend, especialmente en equipos donde pueda aportar en desarrollo web, APIs REST, arquitectura limpia y soluciones escalables."
         />
 
-        <div className="mt-10 grid gap-3 sm:grid-cols-2">
+        <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-3 sm:grid-cols-2">
           <ContactItem icon={<Mail className="size-4" />} label="Email principal" value={profile.emails[0]} href={`mailto:${profile.emails[0]}`} />
           <ContactItem icon={<Mail className="size-4" />} label="Email alternativo" value={profile.emails[1]} href={`mailto:${profile.emails[1]}`} />
           <ContactItem icon={<Github className="size-4" />} label="GitHub" value="github.com/JSarabino" href={profile.github} />
