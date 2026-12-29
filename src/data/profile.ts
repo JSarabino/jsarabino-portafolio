@@ -1,9 +1,10 @@
-import portrait from "@/assets/juan-camilo-sarabino.jpg.asset.json";
-
 export const profile = {
   name: "Juan Camilo Sarabino Alegría",
   title: "Software Developer",
-  photo: { url: portrait.url, alt: "Fotografía de Juan Camilo Sarabino Alegría" },
+  photo: {
+    url: "/juan-camilo-sarabino.jpg",
+    alt: "Fotografía de Juan Camilo Sarabino Alegría",
+  },
   location: "Popayán, Colombia",
   summary:
     "Diseño y desarrollo soluciones de software con énfasis en backend, arquitectura de software e inteligencia artificial aplicada. Mi experiencia en proyectos integra microservicios, comunicación asíncrona, orquestación de servicios y sistemas basados en RAG y agentes inteligentes para resolver problemas reales.",
