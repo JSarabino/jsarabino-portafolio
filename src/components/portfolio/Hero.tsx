@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { profile } from "@/data/profile";
+import { projects } from "@/data/projects";
 import { Download, Github, Linkedin, Mail, MapPin, ArrowRight, GraduationCap, BriefcaseBusiness, FolderGit2, ExternalLink } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
@@ -64,7 +65,7 @@ export function Hero() {
               <div className="border-t border-border pt-6">
                 <ProfileItem icon={FolderGit2} title="Proyectos destacados">
                   <ul className="space-y-2">
-                    {profile.featuredProjects.map((project) => <li key={project.name}><a href={project.repo} target="_blank" rel="noreferrer" className="group flex min-h-11 items-start justify-between gap-3 rounded-md py-2 hover:text-identity-accent"><span><span className="font-semibold">{project.name}</span><span className="block text-sm text-muted-foreground">{project.focus}.</span></span><ExternalLink aria-hidden="true" className="mt-1 size-3.5 shrink-0 text-muted-foreground group-hover:text-identity-accent" /></a></li>)}
+                    {projects.map((project) => <li key={project.name}><a href={project.repository} target="_blank" rel="noreferrer" className="group flex min-h-11 items-start justify-between gap-3 rounded-md py-2 hover:text-identity-accent"><span><span className="font-semibold">{project.name}</span><span className="block text-sm text-muted-foreground">{project.heroFocus}.</span></span><ExternalLink aria-hidden="true" className="mt-1 size-3.5 shrink-0 text-muted-foreground group-hover:text-identity-accent" /></a></li>)}
                   </ul>
                 </ProfileItem>
               </div>

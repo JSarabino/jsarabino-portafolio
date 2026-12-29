@@ -21,11 +21,6 @@ export const profile = {
     modes: "Remoto y presencial",
     onsiteCities: "Popayán, Cali y Bogotá",
   },
-  featuredProjects: [
-    { name: "AgroMercado", focus: "Arquitectura y microservicios", repo: "https://github.com/JSarabino/AgroMercado" },
-    { name: "BimBam Buy", focus: "Inteligencia artificial aplicada", repo: "https://github.com/JSarabino/bimbam-buy-ai-agent" },
-    { name: "NuevaMente", focus: "Backend y orquestación", repo: "https://github.com/No-Country-simulation/G10-LATAM-EQUIPO-7-NUEVAMENTE" },
-  ],
   experience: [
     {
       role: "Desarrollador Fullstack — AgroMercado",
@@ -51,40 +46,6 @@ export const profile = {
         "Backend en Node.js, Express, TypeScript, Sequelize y JWT.",
         "Pruebas unitarias con Karma y Jasmine, documentación técnica para mantenimiento.",
       ],
-      repo: "https://github.com/JSarabino/Sistema-autoevaluacion-docente",
-    },
-  ],
-  projects: [
-    {
-      name: "AgroMercado",
-      role: "Desarrollador Fullstack",
-      status: "Funcional / académico",
-      problem:
-        "Conectar productores locales con compradores urbanos de Popayán mediante una plataforma web escalable.",
-      contribution:
-        "Diseño y desarrollo fullstack, con énfasis en el microservicio Accounts, autenticación, modelado de dominio y documentación técnica.",
-      challenge:
-        "Separar responsabilidades del dominio, manejar comunicación asíncrona y usar persistencia adecuada para comandos y consultas.",
-      solution:
-        "Spring Boot + React desplegados con Docker, aplicando DDD, CQRS, Outbox, RabbitMQ, PostgreSQL, MongoDB, JWT, arquitectura hexagonal y diagramas C4.",
-      tags: ["Spring Boot", "React", "Docker", "PostgreSQL", "MongoDB", "RabbitMQ", "DDD", "CQRS", "JWT"],
-      evidence: "Repositorio público, documentación técnica y diagramas C4.",
-      repo: "https://github.com/JSarabino/AgroMercado",
-    },
-    {
-      name: "Sistema Autoevaluación Docente",
-      role: "Desarrollador Fullstack",
-      status: "Funcional / académico",
-      problem:
-        "Gestionar el proceso de autoevaluación docente del programa de Ingeniería de Sistemas de la Universidad del Cauca.",
-      contribution:
-        "Desarrollo frontend y backend, autenticación, consumo de APIs REST, pruebas y documentación.",
-      challenge:
-        "Organizar una aplicación fullstack con frontend Angular y backend Express/TypeScript manteniendo separación por capas.",
-      solution:
-        "Angular 17 + Angular Material en frontend; Node.js, Express, TypeScript, Sequelize, MySQL y JWT en backend, con pruebas en Karma y Jasmine.",
-      tags: ["Angular 17", "Node.js", "Express", "TypeScript", "Sequelize", "MySQL", "JWT"],
-      evidence: "Repositorio público y documentación técnica.",
       repo: "https://github.com/JSarabino/Sistema-autoevaluacion-docente",
     },
   ],

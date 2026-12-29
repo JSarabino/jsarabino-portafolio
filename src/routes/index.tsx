@@ -1,12 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Navbar } from "@/components/portfolio/Navbar";
 import { Hero } from "@/components/portfolio/Hero";
-import { About } from "@/components/portfolio/About";
-import { ExperienceTimeline } from "@/components/portfolio/ExperienceTimeline";
 import { Projects } from "@/components/portfolio/ProjectCard";
-import { SkillsSection } from "@/components/portfolio/SkillsSection";
-import { Learning } from "@/components/portfolio/Learning";
-import { Certifications } from "@/components/portfolio/Certifications";
+import { Formacion } from "@/components/portfolio/Certifications";
 import { Contact } from "@/components/portfolio/Contact";
 import { Footer } from "@/components/portfolio/Footer";
 import { profile } from "@/data/profile";
@@ -54,12 +50,8 @@ function Index() {
       <Navbar />
       <main>
         <Hero />
-        <About />
-        <ExperienceTimeline />
         <Projects />
-        <SkillsSection />
-        <Learning />
-        <Certifications />
+        <Formacion />
         <Contact />
       </main>
       <Footer />

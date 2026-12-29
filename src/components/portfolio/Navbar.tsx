@@ -1,17 +1,15 @@
 import { useEffect, useState } from "react";
+import { Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { Download, Github, Menu, Moon, Sun, X } from "lucide-react";
 import { profile } from "@/data/profile";
 import { useTheme } from "@/hooks/use-theme";
 
 const links = [
-  { href: "#inicio", label: "Inicio" },
-  { href: "#sobre-mi", label: "Sobre mí" },
-  { href: "#experiencia", label: "Experiencia" },
-  { href: "#proyectos", label: "Proyectos" },
-  { href: "#habilidades", label: "Habilidades" },
-  { href: "#certificaciones", label: "Certificaciones" },
-  { href: "#contacto", label: "Contacto" },
+  { hash: "inicio", label: "Inicio" },
+  { hash: "proyectos", label: "Proyectos" },
+  { hash: "formacion", label: "Formación" },
+  { hash: "contacto", label: "Contacto" },
 ];
 
 export function Navbar() {
@@ -33,19 +31,20 @@ export function Navbar() {
       }`}
     >
       <nav className="portfolio-container flex items-center justify-between gap-3 py-3" aria-label="Principal">
-        <a href="#inicio" className="font-display text-lg font-bold tracking-tight">
+        <Link to="/" hash="inicio" className="font-display text-lg font-bold tracking-tight">
           JS<span className="text-accent">.</span>
-        </a>
+        </Link>
 
         <ul className="hidden items-center gap-0.5 xl:flex">
-          {links.map((l) => (
-            <li key={l.href}>
-              <a
-                href={l.href}
+          {links.map((link) => (
+            <li key={link.hash}>
+              <Link
+                to="/"
+                hash={link.hash}
                 className="rounded-md px-2.5 py-2 text-[15px] font-medium text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
               >
-                {l.label}
-              </a>
+                {link.label}
+              </Link>
             </li>
           ))}
         </ul>
@@ -82,15 +81,16 @@ export function Navbar() {
       {open && (
         <div className="border-t border-border bg-background xl:hidden">
           <ul className="portfolio-container flex flex-col py-2">
-            {links.map((l) => (
-              <li key={l.href}>
-                <a
-                  href={l.href}
+            {links.map((link) => (
+              <li key={link.hash}>
+                <Link
+                  to="/"
+                  hash={link.hash}
                   onClick={() => setOpen(false)}
                   className="block rounded-md px-2.5 py-2 text-[15px] font-medium text-muted-foreground hover:bg-secondary hover:text-foreground"
                 >
-                  {l.label}
-                </a>
+                  {link.label}
+                </Link>
               </li>
             ))}
             <li className="flex gap-2 px-3 py-3 sm:hidden">
