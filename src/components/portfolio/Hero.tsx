@@ -27,16 +27,16 @@ export function Hero() {
             <span aria-hidden="true" className="size-2 shrink-0 rounded-full bg-identity-accent" />
             {profile.availability.label}
           </div>
-          <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
-            {profile.photo && <img src={profile.photo.url} alt={profile.photo.alt} width={112} height={112} fetchPriority="high" className="size-22 shrink-0 rounded-full border border-border object-cover sm:size-28" />}
-            <h1 aria-label={profile.name} className="min-w-0 font-display text-[clamp(2.25rem,4.6vw,4.25rem)] font-bold leading-[1.06] tracking-tight">
+          <div className="flex items-center gap-3 sm:gap-5">
+            {profile.photo && <img src={profile.photo.url} alt={profile.photo.alt} width={120} height={120} fetchPriority="high" className="size-22 shrink-0 rounded-full border border-border object-cover sm:size-30" />}
+            <h1 aria-label={profile.name} className="min-w-0 font-display text-[clamp(1.25rem,5.5vw,2.25rem)] font-bold leading-[1.06] tracking-tight sm:text-[clamp(2.25rem,4.6vw,4.25rem)]">
               <span className="block">{profile.name.split(" ").slice(0, 2).join(" ")}</span>
               <span className="block">{profile.name.split(" ").slice(2).join(" ")}</span>
             </h1>
           </div>
           <p className="mt-4 text-[clamp(1.375rem,2vw,1.625rem)] font-medium text-identity-accent">{profile.title}</p>
           <p className="mt-2 flex items-center gap-1.5 text-sm text-muted-foreground"><MapPin aria-hidden="true" className="size-4" />{profile.location}</p>
-          <p className="mt-6 max-w-[62ch] text-lg leading-[1.75] text-muted-foreground 2xl:text-xl">{profile.summary}</p>
+          <p className="mt-6 max-w-[62ch] text-justify text-lg leading-[1.75] text-muted-foreground 2xl:text-xl">{profile.heroSummary}</p>
           <div className="mt-6">
             <h2 className="mb-3 text-sm font-semibold text-foreground">Tecnologías principales</h2>
             <div className="flex flex-wrap gap-2">
